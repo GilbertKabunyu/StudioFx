@@ -1,0 +1,6 @@
+{
+  "name": "Kestrel FX",
+  "description": "Autonomous forex trading AI agent workstation with live currency analytics, structured trade proposals, and paper portfolio risk management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
